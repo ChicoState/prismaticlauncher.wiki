@@ -18,6 +18,9 @@ Goals:
 
 **Donoven**
 
+<img width="866" height="915" alt="Donoven_Thumbs_Up" src="https://github.com/user-attachments/assets/b2e7be49-d3bc-4291-a2dd-77032528225d" />
+
+
 18 year old male in Golden, Colorado
 
 Sophomore year - Engineer Major
