@@ -1,7 +1,8 @@
 # Personas
-**Leah**
 
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/30f9759f-494d-4cd0-917c-9dc402bea693/d9xalye-ea12851c-8b6c-4362-a921-e36615bfbbae.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzMwZjk3NTlmLTQ5NGQtNGNkMC05MTdjLTlkYzQwMmJlYTY5M1wvZDl4YWx5ZS1lYTEyODUxYy04YjZjLTQzNjItYTkyMS1lMzY2MTViZmJiYWUuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3RTprejlNrKvvxrYrMryY1f8cCRqcver2p7-uScS0Zo)
+![Leah image](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/30f9759f-494d-4cd0-917c-9dc402bea693/d9xalye-ea12851c-8b6c-4362-a921-e36615bfbbae.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzMwZjk3NTlmLTQ5NGQtNGNkMC05MTdjLTlkYzQwMmJlYTY5M1wvZDl4YWx5ZS1lYTEyODUxYy04YjZjLTQzNjItYTkyMS1lMzY2MTViZmJiYWUuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3RTprejlNrKvvxrYrMryY1f8cCRqcver2p7-uScS0Zo)
+
+**Leah**
 
 20 year old female in Omaha, Nebraska
 
@@ -18,10 +19,9 @@ Goals:
 * Enjoy her favorite games
 * Become more acquainted with modding games
 
-**Donoven**
-
 <img width="866" height="915" alt="Donoven_Thumbs_Up" src="https://github.com/user-attachments/assets/b2e7be49-d3bc-4291-a2dd-77032528225d" />
 
+**Donoven**
 
 18 year old male in Golden, Colorado
 
