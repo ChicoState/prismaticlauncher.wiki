@@ -4,6 +4,8 @@
 
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
 
+Prismatic Launcher is a mod manager and game launcher for *Stardew Valley*. You can use this desktop application to install, manage, and run your game instance. You can also manage different instances with different sets of mods. In phase one of development we mostly focused on research in how to accomplish several goals related to the project. Our main goals were integrating SMAPI, developing a basic UI, designing a database, and installing and managing mods. We developed SMAPI integration and a basic UX experience.
+
 ## Methods
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
