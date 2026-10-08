@@ -6,7 +6,7 @@ Prismatic Launcher is a mod manager and game launcher for *Stardew Valley*. You 
 
 ## Methods
 
-We mainly did research through surfing the current documentation of tools surrounding *Stardew Valley* modding. We pulled from a variety of sources including the QT documentation, Nexus Mods API documentation, and SMAPI documentation. We also used ChatGPT to determine if the product was feasible to develop with the tools we found during research. It also provided us with some details on how we should structure and implement the technologies we found.
+We conducted research through browsing the current documentation of tools surrounding *Stardew Valley* modding. We pulled from a variety of sources including the [QT documentation](https://doc.qt.io/), [Nexus Mods API documentation](https://api-docs.nexusmods.com/), and [SMAPI documentation](https://smapi.io/). We also used ChatGPT to determine if the product was feasible to develop with the tools we found during research. It also provided us with some details on how we should structure and implement the technologies we found.
 
 ## Findings
 
