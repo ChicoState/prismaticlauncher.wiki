@@ -10,12 +10,12 @@ We conducted research through browsing the current documentation of tools surrou
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Our findings showed us that QT is a solid framework for building our UI, interacting with the Nexus Mods API is doable, and SMAPI integration while challenging, is very possible and will be a wanted feature. ChatGPT also recommend we provide a way to rate limit Nexus, as Nexus has a 500 request per hour limit, while also providing a way for premium Nexus users to use their premium account. In addition, when it comes to updating mods, SMAPI has a built in update checker
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Our discoveries showed that we wanted a well thought out UI that is easy to navigate while providing integrations with Nexus Mods API for both free and premiere users. We also need SMAPI integration which we can leverage its built in update checker instead of checking through the Nexus Mods API
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Some caveats are any technical details provided by ChatGPT are theoretical, meaning generated code may not work. A bigger bottleneck is with Nexus mods API as it is rate limited. A bigger caveat is that our findings were based in technical details. We did not perform any surveys on Stardew Valley players outside of our team
