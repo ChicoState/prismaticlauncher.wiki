@@ -14,3 +14,9 @@ In **phase two** of development we focused on implementing the following feature
 - Added '*catpacks*' feature similar to *Prism Launcher*
 - Created **wire frames** to outline basic UI features
 - Separated menus to align with **wire frames**
+
+## Contributions
+**Liam**'s contributions:
+- 
+
+**Anthony**'s contributions:
