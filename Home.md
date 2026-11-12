@@ -1,4 +1,4 @@
-Welcome to the **Prismatic Launcher** wiki!
+Welcome to the **Prismatic Launcher** wiki! This wiki documents the development of the application.
 
 In **phase one** of development we focused on researching and light development we accomplished the following:
 - Researched mod installation and management
