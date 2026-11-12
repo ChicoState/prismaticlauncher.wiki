@@ -16,6 +16,7 @@ In **phase two** of development we focused on implementing the following feature
 - Separated menus to align with **wire frames**
 
 ## Contributions
+
 **Liam**'s contributions:
 - 
 
