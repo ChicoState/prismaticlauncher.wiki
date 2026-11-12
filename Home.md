@@ -17,7 +17,6 @@ In **phase two** of development we focused on implementing the following feature
 
 ## Contributions
 
-
 **Liam**'s contributions:
 - 
 
