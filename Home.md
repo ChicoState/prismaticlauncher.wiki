@@ -21,4 +21,6 @@ In **phase two** of development we focused on implementing the following feature
 - 
 
 **Anthony**'s contributions:
-- 
+- Created 3/7 wire frames
+- Wrote user question and gathered informal user feedback
+- Wrote executive summary and contributed to phase II report
