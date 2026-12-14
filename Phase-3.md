@@ -6,7 +6,8 @@ In phase three of development, the usability team focused on preparing and condu
 
 ## Methods
 
-The usability test or study was conducted with (n=6) participants using the **think aloud** protocol. The usability team developed a protocol comprised of eight tasks. These tasks were each designed to test different aspects and components of the prototype. The team would then collect feedback from users. One member of the team would meet with the participants one-on-one and collect notes on how the participant accomplished the tasks they were given. The eight tasks were written as follows:
+The usability test or study was conducted with (n=6) participants using the **think aloud** protocol. The usability team developed a protocol comprised of eight tasks. These tasks were each designed to test different aspects and components of the prototype. This protocol was then used, along with informed consent from each participant, to gather data and feedback from users. One member of the team would meet with the participants one-on-one and collect notes on how the participant accomplished the tasks they were given. The eight tasks were written as follows:
+
 1. "*Your favorite Stardew Valley content creator was playing with a mod that expanded the game. You want to play the mod yourself. Try to install the mod that peaked your interest.*"
     * This task asks users to install a mod from the mod list.
 2. "*Now with the mod installed, you would like to check if it's installed correctly in the game.*"
