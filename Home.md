@@ -1,6 +1,6 @@
 Welcome to the **Prismatic Launcher** wiki! This wiki documents the development of the application.
 
-To view our prototype used in the [usability evaluation](Phase 3) click [here](https://www.figma.com/design/W2VC5Jc5V6vRQgma3zr45C/Prototype?m=auto&t=e5zUkOLSTr0fD881-1)
+To view our prototype used in the [usability evaluation](Phase-3) click [here](https://www.figma.com/design/W2VC5Jc5V6vRQgma3zr45C/Prototype?m=auto&t=e5zUkOLSTr0fD881-1)
 
 In **phase one** of development we focused on researching and light development we accomplished the following:
 - Researched mod installation and management
