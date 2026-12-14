@@ -31,3 +31,4 @@ In **phase three** of development we finalized the app
 - Created 3/7 wire frames
 - Wrote user question and gathered informal user feedback
 - Wrote executive summary and contributed to phase II report
+- Helped develop prototype for usability test
