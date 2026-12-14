@@ -15,6 +15,13 @@ In **phase two** of development we focused on implementing the following feature
 - Created **wire frames** to outline basic UI features
 - Separated menus to align with **wire frames**
 
+In **phase three** of development we finalized the app
+- The usability team conducted a **usability test** (n=6)
+- Added an official release in the form of a flatpak and deb
+- Developed game *instance management* system
+- Implemented *mod toggling* for individual game instances
+- Finished wireframes and created prototype
+
 ## Contributions
 
 **Liam**'s contributions:
