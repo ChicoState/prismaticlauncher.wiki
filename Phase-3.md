@@ -28,6 +28,11 @@ The usability test or study was conducted with (n=6) participants using the **th
 
 ## Findings
 
+<img width="600" height="371" alt="chart(1)" src="https://github.com/user-attachments/assets/baac724c-93da-45eb-91b7-3bf3f73114af" />
+<img width="600" height="371" alt="chart" src="https://github.com/user-attachments/assets/c1b4d50d-c7f8-41c1-b4da-07732e53fc18" />
+
+
+
 ## Conclusions
 
 ## Caveats
