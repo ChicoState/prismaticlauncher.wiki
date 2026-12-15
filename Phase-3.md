@@ -36,3 +36,7 @@ The usability test or study was conducted with (n=6) participants using the **th
 ## Conclusions
 
 ## Caveats
+
+There was some heavy faults with the design of the prototype. Some of these faults were due to limitations of the design software (*Figma*) and others were due to poor feature implementation. We couldn't have users type into textboxes, which made some tasks difficult such as task eight. Other features were hard for users to understand, typically the instance system. Users had a hard time recognizing that there was anything selected on the main menu, making it hard to understand what they were "adding" or "editing".
+
+There were other aspects of the prototype not clear to users, and with more time spent from the team more data could have been collected.
