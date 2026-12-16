@@ -27,7 +27,10 @@ In **phase three** of development we finalized the app
 ## Contributions
 
 **Liam**'s contributions:
-- 
+- Created 4/7 wire frames
+- Contributed to all three phase reports
+- Did the cognitive walkthroughs
+- Helped finish prototypes
 
 **Anthony**'s contributions:
 - Created 3/7 wire frames
