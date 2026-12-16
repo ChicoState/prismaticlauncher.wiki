@@ -28,12 +28,15 @@ The usability test or study was conducted with (n=6) participants using the **th
 
 ## Findings
 
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1LMfRZWh0Jm1aBYFQCynUm6ESf8bIX5hxw8appd-JKVM/edit?usp=sharing) of our findings
+
 <img width="600" height="371" alt="chart(1)" src="https://github.com/user-attachments/assets/baac724c-93da-45eb-91b7-3bf3f73114af" />
 <img width="600" height="371" alt="chart" src="https://github.com/user-attachments/assets/c1b4d50d-c7f8-41c1-b4da-07732e53fc18" />
 
 
-
 ## Conclusions
+
+We find that task 4 and 6 failed us at providing any meaningful data. This is due to the limitations of (*Figma*). In addition, we find that task 1 was our hardest task, showing that adding a new instance is either confusing, or not shown well in the prototype. Recommendations is to make instances clearly shown, write tasks that can be accomplished, only side the minor note of bigger text in some areas. Workable textboxes would also be nice for tasks such as task 8.
 
 ## Caveats
 
